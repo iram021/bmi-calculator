@@ -1,0 +1,33 @@
+body {
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+  font-family: 'Poppins', sans-serif;
+}
+
+.card {
+  border-radius: 20px;
+  padding: 25px;
+  background: #ffffff;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+h2 {
+  font-weight: 600;
+}
+
+.result-box {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+button {
+  font-size: 1.1rem;
+}
+
+.alert {
+  border-radius: 12px;
+}
